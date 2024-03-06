@@ -1,0 +1,9 @@
+**RUNNING TIME AND BIG O NATION**
+
+pertama-tama kita akan memahami yang namanya running time. Secara umum kita selalu dihadapkan pada kebutuhan untuk memilih algoritma yang paling efisien dimana kita selalu berusaha untuk melakukan optimasi baik dalam hal waktu maupun ukuran waktu. Pada bagian pertama akan kita sudah mempelajari binary search dan juga simple search. Pertanyaan disini adalah berapa banyak waktu yang bisa kita optimum kan dengan menerapkan lain dari binary search. Pendekatan pertama adalah memeriksa setiap nomor, satu per satu. Jika ini adalah daftar 100 angka, dibutuhkan hingga 100 tebakan. Kalau daftar 4 miliar angka, dibutuhkan hingga 4 miliar tebakan. Jadi jumlah tebakan maksimal sama dengan besarnya daftar. Ini disebut waktu linier. Pencarian biner berbeda Jika daftarnya terdiri dari 100 item, paling banyak dibutuhkan 7 tebakan. Jika daftarnya berisi 4 miliar item, paling banyak dibutuhkan 32 tebakan. Pencarian biner berjalan dalam waktu logaritmik (atau waktu log, sebagaimana penduduk asli menyebutnya). 
+
+**BIG O NOTATION**
+
+Big O notation adalah notasi khusus yang memberitahukan seberapa cepat suatu algoritma. Di sini Mungkin kalian berpendapat bahwa ngapain sih kita harus memperhatikan bikin notation kenapa kita tidak langsung pakai saja algoritmanya nah ternyata dalam kehidupan sehari-hari mostly Kita akan menggunakan algoritma yang didorong oleh orang lain. oleh karenanya ada baiknya bagi kita untuk bisa mengidentifikasi atau membandingkan antara algoritma yang satu dengan algoritma lainnya.
+
+Di bagian ini, saya akan menjelaskan apa itu notasi Big O dan memberi Anda daftar waktu berjalan paling umum untuk algoritma yang menggunakannya.
