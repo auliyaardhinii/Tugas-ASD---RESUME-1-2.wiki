@@ -61,4 +61,46 @@ Berikut contoh praktis yang bisa Anda ikuti di rumah dengan beberapa lembar kert
 
 **BIG O ESTABLISHES A WORST CASE RUNTIME**
 
-Misalkan Anda menggunakan pencarian sederhana untuk mencari seseorang di buku telepon. kita tahu bahwa pencarian sederhana membutuhkan waktu O(n) untuk dijalankan, yang berarti dalam kasus terburuk, Anda harus memeriksa setiap entri di buku telepon kita. Dalam hal ini, Anda sedang mencari Adit. Orang ini adalah entri pertama dalam buku telepon Anda. Jadi Anda tidak perlu melihat setiap entri—Anda menemukannya pada percobaan pertama. Apakah algoritma ini memakan waktu O(n)? Atau apakah butuh waktu O(1) karena Anda menemukan orang tersebut pada percobaan pertama?
+Misalkan Anda menggunakan pencarian sederhana untuk mencari seseorang di buku telepon. kita tahu bahwa pencarian sederhana membutuhkan waktu O(n) untuk dijalankan, yang berarti dalam kasus terburuk, Anda harus memeriksa setiap entri di buku telepon kita. Dalam hal ini, Anda sedang mencari Adit. Orang ini adalah entri pertama dalam buku telepon Anda. Jadi Anda tidak perlu melihat setiap entri—Anda menemukannya pada percobaan pertama. Apakah algoritma ini memakan waktu O(n)? Atau apakah butuh waktu O(1) karena Anda menemukan orang tersebut pada percobaan pertama.
+
+**SOME COMMON BIG O RUNTIME**
+
+Berikut waktu pengoperasian Big O yang sering Anda temui, diurutkan dari yang tercepat hingga yang paling lambat:
+
+- O(log n), juga dikenal sebagai waktu log. Contoh: Binary Search.
+
+- O(n), juga dikenal sebagai waktu linier. Contoh: Simple Search.
+
+- O(n * log n). Contoh: Algoritme pengurutan cepat, seperti quicksort (akan dibahas di bab 4).
+
+- O(n²). Contoh: Algoritme pengurutan yang lambat, seperti pengurutan pilihan.
+
+- O(n!). Contoh: Algoritme yang sangat lambat, seperti staf penjualan keliling. 
+
+- Misalkan kita menggambar kotak yang terdiri dari 16 kotak lagi, dan Anda dapat memilih dari 5 algoritma berbeda untuk melakukannya.
+
+- kita dapat melakukan 10 operasi per detik.
+
+- Jika kita menggunakan algoritma pertama, kita memerlukan waktu O(log n) untuk menggambar grid.
+
+- Dengan waktu O(log n), kita memerlukan 4 operasi untuk menggambar kotak yang terdiri dari 16 kotak (log 16 adalah 4). Jadi, kita memerlukan waktu 0,4 detik untuk menggambar kisi-kisinya.
+
+- Bagaimana jika Anda harus menggambar 1.024 kotak? kita memerlukan log 1.024 = 10 operasi, atau 1 detik untuk menggambar kotak yang terdiri dari 1.024 kotak.
+
+- Angka-angka ini menggunakan algoritma pertama.
+
+- Algoritma kedua lebih lambat, memerlukan waktu O(n)
+
+- Diperlukan 16 operasi untuk menggambar 16 kotak, dan diperlukan 1.024 operasi untuk menggambar 1.024 kotak. 
+
+**BIG O NOTATION (RECAP)**
+
+Untuk saat ini, kesimpulan utamanya adalah sebagai berikut:
+
+- Kecepatan algoritma tidak diukur dalam hitungan detik, namun dalam pertumbuhan jumlah operasi.
+
+- Sebaliknya, kita berbicara tentang seberapa cepat waktu berjalan suatu algoritma meningkat seiring dengan meningkatnya ukuran input.
+
+- Waktu berjalannya algoritma dinyatakan dalam notasi Big O.
+
+- O(log n) lebih cepat dari O(n), tetapi menjadi jauh lebih cepat seiring bertambahnya daftar item yang Anda cari.
