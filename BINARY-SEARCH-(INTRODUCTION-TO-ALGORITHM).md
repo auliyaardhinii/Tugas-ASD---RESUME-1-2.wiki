@@ -31,7 +31,9 @@ di sini kita akan melihat cara yang lebih baik untuk memecahkan permasalahan yan
 
 Ini adalah pencarian biner. Kita baru saja mempelajari algoritma pertama kita.Inilah berapa banyak angka yang dapat Anda hilangkan setiap saat.
 
+```
 100  ITEM  50  25  13  7  4  2  1
+```
 
 Hilangkan separuh angka setiap kali dengan pencarian biner. Berapapun angka yang saya pikirkan, kita dapat menebak maksimal tujuh tebakan-karena kita menghilangkan begitu banyak angka pada setiap tebakan. 
 
@@ -41,7 +43,9 @@ Penjelasan Kinerja Pencarian Biner [2/3]
 Pencarian sederhana dapat memerlukan 240.000 langkah jika kata yang Anda cari adalah kata terakhir dalam buku.
 Dengan setiap langkah pencarian biner, Anda memotong jumlah kata menjadi dua hingga hanya tersisa satu kata.
 
+```
 240k  120k  60k  30k  15k  7.5k  3750  1875  438  464  235  118  54  30  15  8  4  2  1
+```
 
 **Penjelasan Kinerja Pencarian Biner [3/3]**
 
@@ -54,11 +58,14 @@ Contoh :
 
 Log adalah kebalikan dari eksponensial. 
 
+```
 10^2 = 100  log10 100 = 2
 10^3 = 1000  log10 1000 = 3
 2^3 = 8  log2 8 = 3
 2^4 = 16  log2 16 = 4
 2^3 = 32  log2 32 = 5
+```
+
 Dalam buku ini, ketika saya berbicara tentang waktu berjalan dalam notasi Big O, log selalu berarti log2.
 
 **Logaritma [2/2]**
@@ -71,23 +78,30 @@ Untuk daftar 8 elemen, log 8 = 3, karena 2^3 = 8. Jadi untuk daftar 8 angka, And
 Kita lihat cara menulis pencarian biner dengan Python. Contoh kode di sini menggunakan array. kita dapat menyimpan rangkaian elemen dalam deretan keranjang berurutan yang disebut array. Bucket diberi nomor dimulai dengan 0: bucket pertama berada di posisi #0, bucket kedua #1, bucket ketiga #2, dan seterusnya. Fungsi biner_pencarian mengambil array dan item yang diurutkan. Jika item ada dalam array, fungsi akan mengembalikan posisinya. Kita akan melacak bagian array mana yang harus kita cari.
 
 Pada awalnya, ini adalah keseluruhan array:
+
+```
  Low = 0
  High = len(list) – 1
+```
 
 Setiap kali, Anda memeriksa elemen tengah:
 
+```
 Mid = (low + high)/2
 Guess = list[mid]
+```
 
 mid dibulatkan ke bawah oleh Python secara otomatis jika (rendah + tinggi) bukan bilangan genap. Jika perkiraannya terlalu rendah, kita memperbarui nilai rendahnya sesuai dengan itu.
 
+```
 If guess < item:
 Low = mid +1 
-
+```
 Dan jika tebakannya terlalu tinggi, Anda memperbarui yang tinggi.
 
 full code :
 
+```
 def binary_search(list,item):
     low = 0
     high = len(list)-1
@@ -106,7 +120,7 @@ def binary_search(list,item):
 my_list = [1,3,5,7,9]
 print(binary_search(my_list,3))
 print(binary_search(my_list, -1))
-
+```
 #output
 1
 None
