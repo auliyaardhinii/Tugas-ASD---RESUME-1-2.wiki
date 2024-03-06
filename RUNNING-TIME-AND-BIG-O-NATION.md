@@ -4,6 +4,10 @@ pertama-tama kita akan memahami yang namanya running time. Secara umum kita sela
 
 **BIG O NOTATION**
 
-Big O notation adalah notasi khusus yang memberitahukan seberapa cepat suatu algoritma. Di sini Mungkin kalian berpendapat bahwa ngapain sih kita harus memperhatikan bikin notation kenapa kita tidak langsung pakai saja algoritmanya nah ternyata dalam kehidupan sehari-hari mostly Kita akan menggunakan algoritma yang didorong oleh orang lain. oleh karenanya ada baiknya bagi kita untuk bisa mengidentifikasi atau membandingkan antara algoritma yang satu dengan algoritma lainnya.
+Big O notation adalah notasi khusus yang memberitahukan seberapa cepat suatu algoritma. Di sini Mungkin kalian berpendapat bahwa ngapain sih kita harus memperhatikan bikin notation kenapa kita tidak langsung pakai saja algoritmanya nah ternyata dalam kehidupan sehari-hari mostly Kita akan menggunakan algoritma yang didorong oleh orang lain. oleh karenanya ada baiknya bagi kita untuk bisa mengidentifikasi atau membandingkan antara algoritma yang satu dengan algoritma lainnya. Di bagian ini, saya akan menjelaskan apa itu notasi Big O dan memberi Anda daftar waktu berjalan paling umum untuk algoritma yang menggunakannya.
 
-Di bagian ini, saya akan menjelaskan apa itu notasi Big O dan memberi Anda daftar waktu berjalan paling umum untuk algoritma yang menggunakannya.
+Contoh : 
+Di sini kita dihadapkan pada suatu contoh kasus book is writing essays algorithm for NASA. 
+dalam kasus ini ada seseorang yang namanya Bob Bop ini diminta untuk menuliskan suatu algoritma yang akan digunakan oleh Nasa algoritma ini akan dijalankan sewaktu melakukan pendataan roket di bulan dimana algoritma ini digunakan untuk membantu proses perhitungan terkait lokasi pendaratan dan untuk kasus ini pop hanya memiliki waktu 10 detik saja. Bob sedang mencoba untuk memutuskan antara pencarian sederhana dan pencarian biner. Algoritmanya harus cepat dan benar. Di satu sisi, pencarian biner lebih cepat
+
+Di sisi lain, pencarian sederhana lebih mudah untuk ditulis, dan kecil kemungkinan terjadinya bug. Dan Bob benar-benar tidak ingin bug dalam kode mendaratkan roket!
