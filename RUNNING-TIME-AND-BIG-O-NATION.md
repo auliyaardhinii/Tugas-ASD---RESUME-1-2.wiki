@@ -8,6 +8,57 @@ Big O notation adalah notasi khusus yang memberitahukan seberapa cepat suatu alg
 
 Contoh : 
 Di sini kita dihadapkan pada suatu contoh kasus book is writing essays algorithm for NASA. 
-dalam kasus ini ada seseorang yang namanya Bob Bop ini diminta untuk menuliskan suatu algoritma yang akan digunakan oleh Nasa algoritma ini akan dijalankan sewaktu melakukan pendataan roket di bulan dimana algoritma ini digunakan untuk membantu proses perhitungan terkait lokasi pendaratan dan untuk kasus ini pop hanya memiliki waktu 10 detik saja. Bob sedang mencoba untuk memutuskan antara pencarian sederhana dan pencarian biner. Algoritmanya harus cepat dan benar. Di satu sisi, pencarian biner lebih cepat
+dalam kasus ini ada seseorang yang namanya Bob Bop ini diminta untuk menuliskan suatu algoritma yang akan digunakan oleh Nasa algoritma ini akan dijalankan sewaktu melakukan pendataan roket di bulan dimana algoritma ini digunakan untuk membantu proses perhitungan terkait lokasi pendaratan dan untuk kasus ini pop hanya memiliki waktu 10 detik saja. Bob sedang mencoba untuk memutuskan antara pencarian sederhana dan pencarian biner. Algoritmanya harus cepat dan benar. Bob menuliskan algoritma Sin persatu ini maka sangat kecil kemungkinan untuk membuat suatu kesalahan. Di sisi lain, pencarian sederhana lebih mudah untuk ditulis, dan kecil kemungkinan terjadinya bug. Dan Bob benar-benar tidak ingin bug dalam kode mendaratkan roket!
 
-Di sisi lain, pencarian sederhana lebih mudah untuk ditulis, dan kecil kemungkinan terjadinya bug. Dan Bob benar-benar tidak ingin bug dalam kode mendaratkan roket!
+**ALGORITHM RUNNING TIMES GROW AT DIFFERENT RATES**
+
+- Anggap saja diperlukan 1 milidetik untuk memeriksa satu elemen.
+
+- Untuk ekstra hati-hati, Bob memutuskan untuk mengatur waktu kedua algoritma dengan daftar 100 elemen.
+
+- Dengan pencarian sederhana, Bob harus memeriksa 100 elemen, sehingga pencarian membutuhkan waktu 100 ms untuk dijalankan.
+
+- Di sisi lain, dia hanya perlu memeriksa 7 elemen dengan pencarian biner (log2 100 kira-kira 7), sehingga pencarian tersebut membutuhkan waktu 7 ms untuk dijalankan.
+
+Namun secara realistis, daftar tersebut akan memiliki lebih dari satu miliar elemen. Bob menjalankan penelusuran biner dengan 1 miliar elemen, dan memerlukan waktu 30 ms (log2 1.000.000.000 kira-kira 30). "Pencarian biner sekitar 15 kali lebih cepat daripada pencarian sederhana, karena pencarian sederhana memerlukan waktu 100 ms dengan 100 elemen, dan pencarian biner memerlukan waktu 7 ms. Jadi pencarian sederhana akan memakan waktu 30 x 15 = 450 ms, bukan? Jauh di bawah ambang batas saya yaitu 10 detik." Bob memutuskan untuk melakukan pencarian sederhana. Ternyata Bob salah, durasi pencarian sederhana dengan 1 miliar item adalah 1 miliar ms, yaitu 11 hari. Masalahnya adalah waktu berjalan untuk pencarian biner dan pencarian sederhana tidak tumbuh pada tingkat yang sama. 
+
+```
+                       | SIMPLE SEARCH    |   BINARY SEARCH 
+--------------------------------------------------------------
+100 elements           |   100ms          |     7ms
+10.000 elements        |  10 seconds      |     14ms 
+1.000.000.000 elements |  11 days         |     32ms
+---------------------------------------------------------------
+```
+Seiring bertambahnya jumlah item, pencarian biner membutuhkan lebih banyak waktu untuk dijalankan. Namun pencarian sederhana membutuhkan lebih banyak waktu untuk dijalankan. Jadi ketika daftar angka semakin besar, pencarian biner tiba-tiba menjadi jauh lebih cepat dibandingkan pencarian sederhana. Oleh karena itu, mengetahui berapa lama waktu yang dibutuhkan suatu algoritme untuk berjalan saja tidak cukup—Anda perlu mengetahui berapa lama waktu yang berjalan meningkat seiring bertambahnya ukuran daftar, di situlah notasi Big O berperan.
+
+**BIG O NOTATION EXPLAINED**
+
+Notasi Big O memberi tahu Anda seberapa cepat suatu algoritma. Misalnya, Anda memiliki daftar ukuran n. Pencarian sederhana perlu memeriksa setiap elemen, sehingga memerlukan n operasi. Run time dalam notasi Big O adalah O(n). Big O tidak memberi tahu Anda kecepatan dalam hitungan detik. Notasi O Besar memungkinkan Anda membandingkan jumlah operasi. Ini memberi tahu Anda seberapa cepat algoritme berkembang. Ini memberi tahu Anda jumlah operasi yang akan dilakukan suatu algoritma. Disebut notasi O Besar karena Anda membutuhkan "O besar" di depan jumlah operasi.
+
+**Visualizing different Big O run times (another simple case study)**
+
+Berikut contoh praktis yang bisa Anda ikuti di rumah dengan beberapa lembar kertas dan pensil. Misalkan Anda harus menggambar kotak yang terdiri dari 16 kotak.
+
+```
+----------------
+1 | 2  | 3 | 4 |
+5 | 6  | 7 | 8 |
+9 | 10 | 1 | 12|
+13| 14 | 15| 16|
+----------------
+```
+
+- cara yang paling sederhana tentunya adalah menggambar 16 posisiny satu persatu
+- notasi Big O menghitung jumlah operasi
+- Dalam contoh ini, menggambar satu kotak adalah satu operasi, Anda harus menggambar 16 kotak. Berapa banyak operasi yang diperlukan untuk menggambar satu kotak dalam satu waktu.
+
+**Algorithm 1**
+
+- Setiap lipatan menggandakan jumlah kotak. Anda membuat 16 kotak dengan 4 operasi!
+- Kita dapat "menggambar" kotak dua kali lebih banyak pada setiap lipatan, sehingga Anda dapat menggambar 16 kotak dalam 4 langkah.
+- Berapa waktu berjalan untuk algoritma ini? 1 membutuhkan waktu O(n), dan algoritma 2 membutuhkan waktu O(log n).
+
+**BIG O ESTABLISHES A WORST CASE RUNTIME**
+
+Misalkan Anda menggunakan pencarian sederhana untuk mencari seseorang di buku telepon. kita tahu bahwa pencarian sederhana membutuhkan waktu O(n) untuk dijalankan, yang berarti dalam kasus terburuk, Anda harus memeriksa setiap entri di buku telepon kita. Dalam hal ini, Anda sedang mencari Adit. Orang ini adalah entri pertama dalam buku telepon Anda. Jadi Anda tidak perlu melihat setiap entri—Anda menemukannya pada percobaan pertama. Apakah algoritma ini memakan waktu O(n)? Atau apakah butuh waktu O(1) karena Anda menemukan orang tersebut pada percobaan pertama?
